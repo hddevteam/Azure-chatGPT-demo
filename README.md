@@ -330,3 +330,15 @@ After migration, you can verify the data has been correctly migrated by:
 - Logging in to the application and confirming all your profiles are available
 
 Now you're all set to explore and develop your chatbot application using JavaScript and the Azure OpenAI API. Happy coding! 🎉
+
+---
+
+## More from HD Dev Team
+
+We also build tools for related everyday workflows:
+
+- [AlwaysOn AI](https://beiwen-app.github.io/)
+- [LexiSprig](https://lexisprig-app.github.io/)
+- [AIMemoir](https://hddevteam.github.io/MemoirAI/)
+
+👉 [Browse all products, open-source projects, and extensions by platform](https://hddevteam.github.io/en/)
