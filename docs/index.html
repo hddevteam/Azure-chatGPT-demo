@@ -220,7 +220,7 @@
                     <div class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24"><path d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                     <h3 class="feature-card__title">Speech Services</h3>
                     <p class="feature-card__description">
-                        Azure Text-to-Speech and Speech-to-Text integration with batch transcription support using Whisper model.
+                        Azure Text-to-Speech and Speech-to-Text integration. The historical Whisper batch sample configuration (<code>v3.2-preview.2</code>) retired on March 31, 2026; migrate to a supported endpoint/API version and verify before use (private configurations may differ). See <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text" target="_blank" rel="noopener">Azure Speech-to-Text REST API docs</a>.
                     </p>
                 </div>
 
@@ -245,9 +245,9 @@
                 <!-- News Integration -->
                 <div class="feature-card">
                     <div class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-                    <h3 class="feature-card__title">Bing News Integration</h3>
+                    <h3 class="feature-card__title">Bing News Integration (Legacy / Retired)</h3>
                     <p class="feature-card__description">
-                        Get the latest news updates through Bing API integration directly in your conversations.
+                        This is a historical integration. Bing Search v7 was retired on August 11, 2025. The existing implementation does not provide a current live news integration. See the <a href="https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement" target="_blank" rel="noopener">Bing Search API retirement announcement</a>.
                     </p>
                 </div>
             </div>
@@ -285,9 +285,9 @@
                     <p class="demo__item-description">Save conversations as markdown files</p>
                 </div>
                 <div class="demo__item">
-                    <img src="assets/images/screenshots/screenshot_desktop_stt_batch.png" alt="Batch Transcription" class="demo__img" onclick="openImageModal(this)">
-                    <h3 class="demo__item-title">Batch Audio Transcription</h3>
-                    <p class="demo__item-description">Process multiple audio files simultaneously</p>
+                    <img src="assets/images/screenshots/screenshot_desktop_stt_batch.png" alt="Historical Batch Transcription Example" class="demo__img" onclick="openImageModal(this)">
+                    <h3 class="demo__item-title">Batch Audio Transcription (Historical Example)</h3>
+                    <p class="demo__item-description">Historical batch transcription example; requires migrating from the retired <code>v3.2-preview.2</code> sample before use. See <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text" target="_blank" rel="noopener">official docs</a>.</p>
                 </div>
             </div>
         </div>
