@@ -217,7 +217,7 @@
                     <div class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24"><path d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                     <h3 class="feature-card__title">语音服务</h3>
                     <p class="feature-card__description">
-                        Azure 文本转语音和语音转文本集成，支持使用 Whisper 模型的批量转录。
+                        Azure 文本转语音与语音转文本集成。历史 Whisper 批量转录示例配置（<code>v3.2-preview.2</code>）已于 2026 年 3 月 31 日退役；使用前须迁移至受支持的端点/API 版本并验证（私有配置可能不同）。详见 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text" target="_blank" rel="noopener">Azure 语音转文本 REST API 文档</a>。
                     </p>
                 </div>
 
@@ -242,9 +242,9 @@
                 <!-- News Integration -->
                 <div class="feature-card">
                     <div class="feature-card__icon"><svg class="icon" viewBox="0 0 24 24"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-                    <h3 class="feature-card__title">Bing 新闻集成</h3>
+                    <h3 class="feature-card__title">Bing 新闻集成（历史遗留 / 已退役）</h3>
                     <p class="feature-card__description">
-                        通过 Bing API 集成直接在对话中获取最新新闻更新。
+                        这是历史集成。Bing Search v7 已于 2025 年 8 月 11 日退役，现有实现不提供当前实时新闻集成。详见 <a href="https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement" target="_blank" rel="noopener">Bing Search API 退役公告</a>。
                     </p>
                 </div>
             </div>
@@ -282,9 +282,9 @@
                     <p class="demo__item-description">保存对话为 markdown 文件</p>
                 </div>
                 <div class="demo__item">
-                    <img src="../assets/images/screenshots/screenshot_desktop_stt_batch.png" alt="批量转录" class="demo__img" onclick="openImageModal(this)">
-                    <h3 class="demo__item-title">批量转录</h3>
-                    <p class="demo__item-description">使用 Whisper 模型进行音频文件批量转录</p>
+                    <img src="../assets/images/screenshots/screenshot_desktop_stt_batch.png" alt="历史批量转录示例" class="demo__img" onclick="openImageModal(this)">
+                    <h3 class="demo__item-title">批量转录（历史示例）</h3>
+                    <p class="demo__item-description">历史批量转录示例；使用前须从已退役的 <code>v3.2-preview.2</code> 示例配置迁移。详见<a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text" target="_blank" rel="noopener">官方文档</a>。</p>
                 </div>
                 <div class="demo__item">
                     <img src="../assets/images/screenshots/screenshot_profile_manager.png" alt="配置文件管理器" class="demo__img" onclick="openImageModal(this)">
